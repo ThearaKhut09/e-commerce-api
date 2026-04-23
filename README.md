@@ -63,6 +63,22 @@ Production-ready backend API for an e-commerce system using clean architecture a
   - Create from cart (transactional)
   - User order history + details
   - Admin status updates (`PENDING`, `PAID`, `SHIPPED`, `DELIVERED`)
+- Search
+  - Global search endpoint for products and categories
+- Payments
+  - Pay order endpoint (marks order as paid)
+  - User payment history and order payment details
+- Reviews
+  - Product reviews listing
+  - Authenticated create/update/delete own review
+- Coupons
+  - Public coupon validation by code and amount
+  - Admin coupon CRUD and activation controls
+- Wishlist
+  - User wishlist add/list/remove/clear
+- Admin
+  - Dashboard overview stats
+  - Paginated users/orders/payments endpoints
 - Security
   - CORS
   - Helmet
@@ -169,8 +185,14 @@ npm run prisma:seed
 - `/api/v1/users`
 - `/api/v1/products`
 - `/api/v1/categories`
+- `/api/v1/search`
 - `/api/v1/cart`
 - `/api/v1/orders`
+- `/api/v1/payments`
+- `/api/v1/reviews`
+- `/api/v1/coupons`
+- `/api/v1/wishlist`
+- `/api/v1/admin`
 
 See:
 
