@@ -9,18 +9,18 @@ const orderRoutes = require("./order.routes");
 const router = express.Router();
 
 router.get("/", (_req, res) => {
-	res.json({
-		success: true,
-		message: "E-commerce API v1",
-		endpoints: [
-			"/api/v1/auth",
-			"/api/v1/users",
-			"/api/v1/products",
-			"/api/v1/categories",
-			"/api/v1/cart",
-			"/api/v1/orders",
-		],
-	});
+  res.json({
+    success: true,
+    message: "E-commerce API v1",
+    endpoints: [
+      "/api/v1/auth",
+      "/api/v1/users",
+      "/api/v1/products",
+      "/api/v1/categories",
+      "/api/v1/cart",
+      "/api/v1/orders",
+    ],
+  });
 });
 
 router.use("/auth", authRoutes);
